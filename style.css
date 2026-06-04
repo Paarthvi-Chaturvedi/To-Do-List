@@ -5,7 +5,7 @@ body{
     text-align: center;
 }
 
-header h3{
+h3{
     margin: 2em auto 0 auto;
     padding: 0.5em;
     /* border: 2px solid red; */
@@ -16,10 +16,14 @@ header h3{
 
 
 main{
+    background-color: aqua;
     max-width: 500px;
     margin: 1em auto 1em auto;
     width: 100%;
     position: relative;
+    max-height: 600px;
+    height: 100vh;
+    text-align: center;
 }
 
 #input-el{
@@ -31,9 +35,18 @@ main{
 
 #button-el{
     position: absolute;
-    top: 5%;
+    top: 12.2%;
     left: 75%;
     border-radius: 50%;
     padding: 0.7em 1em;
     cursor: pointer;
+}
+
+ul li{
+    list-style: none;
+    max-width: 300px;
+    margin: 0.2em auto;
+    text-align: start;
+    padding: 0.5em 1.5em;
+    border: 2px solid red;
 }
